@@ -1,0 +1,30 @@
+{
+  "name": "away-backend",
+  "version": "1.0.0",
+  "description": "Backend con Express.js y MySQL para la pagina de presentacion del videojuego Away.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "check": "node --check src/server.js && node --check src/app.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "xampp",
+    "away",
+    "backend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
